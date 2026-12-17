@@ -1,0 +1,14 @@
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configurações pessoais do editor
+.vscode/
+
+# Vídeos brutos e arquivos pesados (não suba para o GitHub)
+*.mp4
+*.mov
+*.mkv
+*.prproj
+*.drp
