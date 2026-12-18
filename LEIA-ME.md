@@ -6,7 +6,8 @@ Site do meu portfólio como editor de vídeo. É um site estático, feito só co
 
 ```
 portfolio-editor-de-video/
-├── index.html      → o conteúdo do site: textos, seções, contatos
+├── index.html      → o site em PORTUGUÊS: textos, seções, contatos
+├── en.html         → o site em INGLÊS (mesma estrutura, textos traduzidos)
 ├── css/
 │   └── style.css   → o visual: cores, fontes, tamanhos, espaçamentos
 ├── js/
@@ -34,7 +35,15 @@ Depois clique com o botão direito no `index.html` e escolha **Open with Live Se
 | Seus vídeos | `js/projetos.js` (as instruções estão no começo do arquivo) |
 | Texto "Sobre mim" e programas que usa | `index.html`: seção `id="sobre"` |
 | E-mail, WhatsApp, Instagram | `index.html`: seção `id="contato"` |
-| Cores | `css/style.css`: as primeiras linhas (`--coral`, `--sky`, etc.) |
+| Cores | `css/style.css`: as primeiras linhas (`--rosa`, `--roxo`, `--lilas`, `--amarelo`) |
+
+## Dois idiomas (português e inglês)
+
+O site tem duas páginas: `index.html` (português) e `en.html` (inglês). O botão **EN / PT** no menu troca entre elas.
+
+- **Mudou um texto?** Mude nos dois arquivos: o `index.html` e o `en.html`.
+- **Os vídeos** ficam só no `js/projetos.js`, e cada um tem o título e o cliente nos dois idiomas (`titulo` e `titulo_en`, `cliente` e `cliente_en`).
+- **As cores e o visual** ficam no `css/style.css`, compartilhado pelas duas páginas.
 
 ### Colocar sua foto
 

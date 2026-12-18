@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video editing portfolio</title>
+<meta name="claude:search" content="Portfolio website for a video editor, in English, with an illustrated editing timeline at the top, a work gallery filtered by category, services, workflow, about and contact sections. Dark editing-suite look in purple, pink and yellow. Also called a personal site, videographer portfolio or showreel page.">
+<link rel="alternate" hreflang="pt-BR" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#home"><i></i>Yuri Assis (YA6)</a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a class="cta" href="#contact">Contact</a>
+      <a class="lang" href="index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band" id="home">
+  <div class="wrap hero">
+    <div>
+      <h1>Video editor for creators</h1>
+      <p class="lead">I edit videos for YouTube, Reels and TikTok, ads and events. Paced cuts, color, sound and captions, delivered in the right format for every platform.</p>
+      <div class="acts">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Get a quote</a>
+      </div>
+      <ul class="tags">
+        <li>Cutting and pacing</li><li>Color grading</li><li>Motion and captions</li>
+      </ul>
+    </div>
+
+    <div class="suite" aria-label="Illustration of a video editing timeline">
+      <div class="bar"><b></b><b></b><b></b><span>projeto_YA6</span></div>
+      <div class="viewer">
+        <svg viewBox="0 0 640 300" role="img" aria-label="Video frame: sunset over mountains with a person filming">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1650"/><stop offset=".62" stop-color="#ff4fa3"/><stop offset="1" stop-color="#ffd23f"/></linearGradient>
+            <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7ab8"/><stop offset="1" stop-color="#2b2140"/></linearGradient>
+          </defs>
+          <rect width="640" height="300" fill="url(#sky)"/>
+          <circle cx="420" cy="178" r="46" fill="#fff0a8"/>
+          <path d="M0 190 L90 120 L160 165 L250 95 L340 170 L430 128 L520 160 L640 110 L640 220 L0 220Z" fill="#8a3a8e" opacity=".75"/>
+          <path d="M0 210 L120 150 L200 190 L300 140 L380 200 L480 160 L560 195 L640 170 L640 230 L0 230Z" fill="#4a2266"/>
+          <rect y="222" width="640" height="78" fill="url(#lake)"/>
+          <rect x="380" y="236" width="80" height="4" rx="2" fill="#fff0a8" opacity=".7"/>
+          <rect x="395" y="248" width="50" height="3" rx="1.5" fill="#fff0a8" opacity=".5"/>
+          <path d="M0 300 L0 250 Q80 236 170 248 L210 300Z" fill="#1a0d2e"/>
+          <g fill="#1a0d2e">
+            <circle cx="120" cy="178" r="11"/>
+            <path d="M106 193 Q120 186 134 193 L138 244 L102 244Z"/>
+            <rect x="132" y="196" width="26" height="16" rx="3"/>
+            <rect x="156" y="200" width="10" height="8" rx="2"/>
+          </g>
+          <g stroke="#fff" stroke-opacity=".35" fill="none" stroke-width="1"><path d="M213 0V300M427 0V300M0 100H640M0 200H640"/></g>
+        </svg>
+        <div class="tc" id="tc">00:01:24:12</div>
+      </div>
+      <div class="tl">
+        <div class="ruler"></div>
+        <div class="trk"><b>V2</b><div class="lane"><div class="clip" style="left:30%;width:22%;background:var(--lilas)">Title</div><div class="clip" style="left:70%;width:18%;background:var(--lilas)">Caption</div></div></div>
+        <div class="trk"><b>V1</b><div class="lane"><div class="clip" style="left:0;width:24%;background:var(--roxo)">Intro</div><div class="clip" style="left:25%;width:31%;background:var(--roxo)">Interview</div><div class="clip" style="left:57%;width:20%;background:var(--roxo)">B-roll</div><div class="clip" style="left:78%;width:22%;background:var(--roxo)">Outro</div></div></div>
+        <div class="trk"><b>A1</b><div class="lane a"><div class="clip wave" style="left:0;width:77%;background:var(--amarelo)">Voice</div></div></div>
+        <div class="trk"><b>A2</b><div class="lane a"><div class="clip wave" style="left:0;width:100%;background:var(--rosa)">Music</div></div></div>
+        <div class="ph" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band sec2" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Work</h2>
+        <p class="lead">A selection of projects. Click to watch.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <p class="lead">From raw footage to a video ready to publish.</p>
+    <div class="svc">
+      <div style="--c:var(--rosa)"><h3>YouTube videos</h3><p>Dynamic cutting, silence removal, zooms, b-roll, music and sound effects, plus a thumbnail if you need one.</p></div>
+      <div style="--c:var(--roxo)"><h3>Reels, TikTok and Shorts</h3><p>Vertical format with a hook in the first seconds, animated captions and pacing that keeps people from scrolling past.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec2">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div style="--c:var(--rosa)"><h3>Briefing</h3><p>You tell me the goal and the audience, and send references and the raw footage.</p></div>
+      <div style="--c:var(--amarelo)"><h3>First cut</h3><p>I deliver a first version with the structure and pacing of the video.</p></div>
+      <div style="--c:var(--roxo)"><h3>Revisions</h3><p>You point out what to change and I refine color, sound, captions and details.</p></div>
+      <div style="--c:var(--lilas)"><h3>Delivery</h3><p>Final file in high quality, in the right format for each platform.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <img class="photo" src="imagens/foto_editor.jpeg" alt="Photo of Yuri Assis">
+    <div>
+      <h2>About me</h2>
+      <p class="lead">My name is Yuri Assis. I'm a video editor who turns hours of footage into short, clear, well-paced stories. I like to understand the goal of each video before I make the first cut.</p>
+      <p>I've been editing videos for a year, for my own YouTube channel and for clients who promote events on Instagram. I love working on funny videos and gaming content, but I also deliver quality edits for vlogs and reacts.</p>
+      <ul class="tools">
+        <li>DaVinci Resolve</li><li>Photoshop</li>
+      </ul>
+      <a class="btn roxo" href="https://www.youtube.com/@RetroCelso" target="_blank" rel="noopener">My YouTube channel</a>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let's edit your next video</h2>
+    <p class="lead">Tell me about your project and I'll get back to you with a timeline and a quote.</p>
+    <div class="ways">
+      <a href="mailto:yuri.ti.assis@gmail.com"><small>Email</small><strong>yuri.ti.assis@gmail.com</strong></a>
+      <a href="https://wa.me/5535991571518"><small>WhatsApp</small><strong>+55 35 99157-1518</strong></a>
+      <a href="https://www.instagram.com/yuri_assis._/"><small>Instagram</small><strong>@yuri_assis._</strong></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Yuri Assis · Video editor</span>
+  <a href="#home">Back to top</a>
+</footer>
+
+<script src="js/projetos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
